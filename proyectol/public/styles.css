@@ -1,0 +1,40 @@
+/* Estilos simples para la demo */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 20px;
+  background-color: rgb(208, 177, 238);
+}
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+label {
+  display: block;
+  margin-top: 8px;
+}
+input[type=text], input[type=password] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  box-sizing: border-box;
+}
+button {
+  margin-top: 12px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+.message {
+  margin-top: 8px;
+  color: #333;
+}
+.message.error { color: #b00020 }
+.message.success { color: #0b8a1e }

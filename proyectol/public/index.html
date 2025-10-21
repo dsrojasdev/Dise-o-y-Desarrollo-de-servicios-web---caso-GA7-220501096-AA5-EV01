@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Registro e Inicio de Sesión</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Registro e Inicio de sesión</h1>
+
+      <div class="card">
+        <h2>Registro</h2>
+        <form id="registerForm">
+          <label>Usuario</label>
+          <input type="text" id="regUsername" required />
+          <label>Contraseña</label>
+          <input type="password" id="regPassword" required />
+          <button type="submit">Registrar</button>
+        </form>
+        <div id="regMessage" class="message"></div>
+      </div>
+
+      <div class="card">
+        <h2>Inicio de sesión</h2>
+        <form id="loginForm">
+          <label>Usuario</label>
+          <input type="text" id="logUsername" required />
+          <label>Contraseña</label>
+          <input type="password" id="logPassword" required />
+          <button type="submit">Iniciar sesión</button>
+        </form>
+        <div id="logMessage" class="message"></div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
